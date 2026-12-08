@@ -1,7 +1,6 @@
 node_modules/
 *.log
 *.bak
-tree.txt
 rtk-v1-*
 .DS_Store
 .env
