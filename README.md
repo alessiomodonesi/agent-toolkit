@@ -1,5 +1,7 @@
 # Agent Toolkit — CLI Agent Plugins, Skills & Configurations
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/alessiomodonesi/agent-toolkit?utm_source=readme&utm_medium=badge)
+
 A version-controlled toolkit of custom plugins, behavioral rules, and reusable skills for terminal-based AI coding agents. Currently centered around **OpenCode** (living directly inside `~/.config/opencode`) and structured for effortless portability across **Claude Code**, **OpenAI Codex CLI**, **GitHub Copilot CLI**, and **Antigravity**.
 
 ---
