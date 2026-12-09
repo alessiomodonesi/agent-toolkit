@@ -68,7 +68,7 @@ Both local plugins support OpenCode's dual entrypoint architecture (`setup(ctx)`
 1. **Clone the repository directly into `~/.config/opencode`:**
 
    ```bash
-   git clone https://github.com/<your-username>/agent-toolkit.git ~/.config/opencode
+   git clone https://github.com/alessiomodonesi/agent-toolkit.git ~/.config/opencode
    cd ~/.config/opencode
    ```
 
